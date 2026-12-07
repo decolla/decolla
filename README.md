@@ -14,23 +14,6 @@
 Desenvolvo APIs em .NET (C#), pipelines de streaming com Apache Kafka e integrações de Machine Learning. Estou
 começando uma iniciação científica em streaming assíncrono de vídeo 4K pela rede.
 
-Busco vaga de **estágio ou júnior** em back-end, dados ou ML, de preferência remota.
-
-### No estágio (Laboratório de Redes Inteligentes, UFU)
-
-- Desenvolvo, em equipe, um sistema web que substitui o módulo SAP PM para cerca de 1.000 usuários, com requisitos
-  levantados junto à Comgás e à Petrobras.
-- Alarmes em tempo real com **Apache Kafka** (Avro, DLQ): o alarme abre quando um sensor sai do limite, fecha quando
-  ele volta ao normal e aparece no Grafana.
-- Comparei motores de alarme em .NET, **Apache Flink** e **Spark** com dados simulados e os mesmos limites de CPU e
-  memória: a 5.050 mensagens/s, a latência p95 foi de 7, 11 e 459 ms.
-- APIs em **ASP.NET Core** com Entity Framework Core, PostgreSQL e SQL Server; escrevi a maior parte dos 257 testes em
-  xUnit, com CI/CD no Azure Pipelines.
-- Integrei redes neurais que preveem falhas em estações de regulagem de pressão, servidas em **ONNX** por um
-  microsserviço .NET.
-
-O código do laboratório é privado; os projetos abaixo são públicos.
-
 ### Projetos em destaque
 
 | Projeto | O que é | Stack |
